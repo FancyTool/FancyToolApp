@@ -18,10 +18,10 @@
 
 FancyTool brings colorful text, clipboard history, system monitoring, quick controls, and screenshots to your menu bar, along with animated icons and a status dog. Enable the modules you need for a lightweight, practical Mac utility with a little personality.
 
-## Version 1.0.19
+## Version 1.0.20
 
-- Fixed screen corners becoming displaced or failing to return to their positions after display sleep or system wake with multiple monitors.
-- Added a limited series of position checks after wake to handle delayed external display recovery. Pending checks are canceled when the displays or system sleep, or when screen corners are disabled.
+- Fixed an issue where screen corners could remain misaligned after the display or system wakes from sleep.
+- Recreate corner windows during the final wake recovery check to restore their correct positions.
 
 ## Screenshots
 
