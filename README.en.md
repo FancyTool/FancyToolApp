@@ -18,48 +18,45 @@
 
 FancyTool brings colorful text, clipboard history, system monitoring, quick controls, and screenshots to your menu bar, along with animated icons and a status dog. Enable the modules you need for a lightweight, practical Mac utility with a little personality.
 
-## Version 1.0.20
+## Version 1.1.0
 
-- Fixed an issue where screen corners could remain misaligned after the display or system wakes from sleep.
-- Recreate corner windows during the final wake recovery check to restore their correct positions.
+- Reworked menu bar panels, settings pages, and several tools to improve Duo, Monitor, Paster, Runner, Shotter, and Texter interactions and stability.
+- Improved clipboard history, system metric sampling, long screenshot stitching, and animated icon processing.
+- Added status dog feedback animations for copies, screenshots, signature changes, and clicks.
 
-## Screenshots
-
-Current development build. Click an image to view it at full size.
-
-<table>
-  <tr><th>Texter</th><th>Monitor</th><th>Duo</th></tr>
-  <tr><td align="center" valign="top"><a href="doc/screenshots/texter@2x.png"><img src="doc/screenshots/texter@2x.png" width="300" alt="Texter signature and color controls"></a></td><td align="center" valign="top"><a href="doc/screenshots/monitor@2x.png"><img src="doc/screenshots/monitor@2x.png" width="270" alt="Live system monitoring panel"></a></td><td align="center" valign="top"><a href="doc/screenshots/duo@2x.png"><img src="doc/screenshots/duo@2x.png" width="292" alt="Duo controls for Wi-Fi, Bluetooth, sound, display, and input source"></a></td></tr>
-</table>
-
-### Clipboard and screenshot tools
-
-<p><a href="doc/screenshots/paster@2x.png"><img src="doc/screenshots/paster@2x.png" width="960" alt="Clipboard history with search and pinned items"></a></p>
-
-<p><a href="doc/screenshots/shotter@2x.png"><img src="doc/screenshots/shotter@2x.png" width="680" alt="Screenshot editor with annotation tools"></a></p>
-
-### Settings
-
-<table>
-  <tr><th>General</th><th>Runner</th></tr>
-  <tr><td><a href="doc/screenshots/settings-universal@2x.png"><img src="doc/screenshots/settings-universal@2x.png" width="420" alt="General preferences"></a></td><td><a href="doc/screenshots/settings-runner@2x.png"><img src="doc/screenshots/settings-runner@2x.png" width="420" alt="Animated icon and status dog settings"></a></td></tr>
-</table>
-
-<details>
-<summary>Show more settings screenshots</summary>
+## Animated module previews
 
 <table>
   <tr><th>Texter</th><th>Monitor</th></tr>
-  <tr><td><a href="doc/screenshots/settings-texter@2x.png"><img src="doc/screenshots/settings-texter@2x.png" width="420" alt="Signature appearance settings"></a></td><td><a href="doc/screenshots/settings-monitor@2x.png"><img src="doc/screenshots/settings-monitor@2x.png" width="420" alt="Monitor metric settings"></a></td></tr>
-  <tr><th>Duo</th><th>Paster</th></tr>
-  <tr><td><a href="doc/screenshots/settings-duo@2x.png"><img src="doc/screenshots/settings-duo@2x.png" width="420" alt="Duo menu bar settings"></a></td><td><a href="doc/screenshots/settings-paster@2x.png"><img src="doc/screenshots/settings-paster@2x.png" width="420" alt="Clipboard settings"></a></td></tr>
-  <tr><th>Shotter</th><th>Rounder</th></tr>
-  <tr><td><a href="doc/screenshots/settings-shotter@2x.png"><img src="doc/screenshots/settings-shotter@2x.png" width="420" alt="Screenshot shortcut settings"></a></td><td><a href="doc/screenshots/settings-rounder@2x.png"><img src="doc/screenshots/settings-rounder@2x.png" width="420" alt="Screen corner radius setting"></a></td></tr>
+  <tr>
+    <td align="center"><a href="doc/screenshots/texter.gif"><img src="doc/screenshots/texter.gif" width="384" alt="Signature colors, borders, and the status pup making a heart"></a></td>
+    <td align="center"><a href="doc/screenshots/monitor.gif"><img src="doc/screenshots/monitor.gif" width="384" alt="Menu bar metrics and the live system monitor panel"></a></td>
+  </tr>
+  <tr><th>Duo · Mode 1</th><th>Runner</th></tr>
+  <tr>
+    <td align="center"><a href="doc/screenshots/duo-ring.gif"><img src="doc/screenshots/duo-ring.gif" width="384" alt="Ring-style Duo controls with barking on volume changes and a face mask when muted"></a></td>
+    <td align="center"><a href="doc/screenshots/runner.gif"><img src="doc/screenshots/runner.gif" width="384" alt="Animated icon settings and status pup animations"></a></td>
+  </tr>
+  <tr><th>Duo · Mode 2</th><th>Rounder</th></tr>
+  <tr>
+    <td align="center"><a href="doc/screenshots/duo-battery.gif"><img src="doc/screenshots/duo-battery.gif" width="384" alt="Battery-style Duo controls with barking on volume changes and a face mask when muted"></a></td>
+    <td align="center"><a href="doc/screenshots/rounder.gif"><img src="doc/screenshots/rounder.gif" width="384" alt="Screen corners and corner radius settings"></a></td>
+  </tr>
+  <tr><th colspan="2">Paster</th></tr>
+  <tr>
+    <td align="center" colspan="2"><a href="doc/screenshots/paster.gif"><img src="doc/screenshots/paster.gif" width="900" alt="Clipboard history and pinned item examples"></a></td>
+  </tr>
+  <tr><th colspan="2">Shotter</th></tr>
+  <tr>
+    <td align="center" colspan="2"><a href="doc/screenshots/shotter.gif"><img src="doc/screenshots/shotter.gif" width="900" alt="Adding a rectangle, arrow, step number, and text to a screenshot of Settings"></a></td>
+  </tr>
 </table>
 
-</details>
+### Status dog interactions
 
-The interface varies with your macOS version and appearance settings. Hidder is unavailable on macOS 27 and is not shown.
+<p align="center"><a href="doc/screenshots/interactions.gif"><img src="doc/screenshots/interactions.gif" width="900" alt="Status dog interactions for copy, screenshots and clicks"></a></p>
+
+The interface varies with your macOS version and appearance settings. Hidder is unavailable on macOS 27 and later.
 
 ## Features
 

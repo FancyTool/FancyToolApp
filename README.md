@@ -18,48 +18,45 @@
 
 FancyTool 把炫彩签名、剪贴板历史、系统监控、聚合控制和截图等常用工具放进菜单栏，也提供动态图标和状态小狗。各模块可按需启用，目标是做一个轻量、实用、有趣的 Mac 小工具。
 
-## 1.0.20 更新
+## 1.1.0 更新
 
-- 修复屏幕或系统唤醒后，屏幕圆角仍可能错位的问题。
-- 在唤醒恢复的最后一次检查中重建圆角窗口，确保圆角恢复到正确位置。
+- 重构菜单栏弹窗、设置页面和多项工具的界面布局，提升 Duo、Monitor、Paster、Runner、Shotter、Texter 的交互与稳定性。
+- 优化剪贴板历史、系统监控采样、长截图拼接和动态图标处理。
+- 增加状态小狗在复制、截图、签名修改和点击时的反馈动画。
 
-## 实际效果
-
-以下为当前开发版本的实际界面。点击图片可查看原图。
-
-<table>
-  <tr><th>炫彩签名 · Texter</th><th>系统监控 · Monitor</th><th>聚合控制 · Duo</th></tr>
-  <tr><td align="center" valign="top"><a href="doc/screenshots/texter@2x.png"><img src="doc/screenshots/texter@2x.png" width="300" alt="炫彩签名弹窗与配色设置"></a></td><td align="center" valign="top"><a href="doc/screenshots/monitor@2x.png"><img src="doc/screenshots/monitor@2x.png" width="270" alt="系统监控实时面板"></a></td><td align="center" valign="top"><a href="doc/screenshots/duo@2x.png"><img src="doc/screenshots/duo@2x.png" width="292" alt="聚合控制中的 Wi-Fi、蓝牙、声音、显示器和输入法"></a></td></tr>
-</table>
-
-### 剪贴面板与截图工具
-
-<p><a href="doc/screenshots/paster@2x.png"><img src="doc/screenshots/paster@2x.png" width="960" alt="支持搜索和置顶的剪贴记录"></a></p>
-
-<p><a href="doc/screenshots/shotter@2x.png"><img src="doc/screenshots/shotter@2x.png" width="680" alt="带标注工具栏的截图编辑器"></a></p>
-
-### 设置界面
+## 模块动图
 
 <table>
-  <tr><th>通用</th><th>动态图标</th></tr>
-  <tr><td><a href="doc/screenshots/settings-universal@2x.png"><img src="doc/screenshots/settings-universal@2x.png" width="420" alt="通用设置"></a></td><td><a href="doc/screenshots/settings-runner@2x.png"><img src="doc/screenshots/settings-runner@2x.png" width="420" alt="动态图标与状态小狗设置"></a></td></tr>
+  <tr><th>炫彩签名 · Texter</th><th>系统监控 · Monitor</th></tr>
+  <tr>
+    <td align="center"><a href="doc/screenshots/texter.gif"><img src="doc/screenshots/texter.gif" width="384" alt="签名配色、边框变化与南国比心反馈"></a></td>
+    <td align="center"><a href="doc/screenshots/monitor.gif"><img src="doc/screenshots/monitor.gif" width="384" alt="系统监控菜单栏项目与实时监控窗口"></a></td>
+  </tr>
+  <tr><th>聚合控制 · Duo · 模式 1</th><th>动态图标 · Runner</th></tr>
+  <tr>
+    <td align="center"><a href="doc/screenshots/duo-ring.gif"><img src="doc/screenshots/duo-ring.gif" width="384" alt="圆环模式、音量调节时吠叫与静音时佩戴口罩"></a></td>
+    <td align="center"><a href="doc/screenshots/runner.gif"><img src="doc/screenshots/runner.gif" width="384" alt="动态图标设置与状态小狗动画"></a></td>
+  </tr>
+  <tr><th>聚合控制 · Duo · 模式 2</th><th>屏幕圆角 · Rounder</th></tr>
+  <tr>
+    <td align="center"><a href="doc/screenshots/duo-battery.gif"><img src="doc/screenshots/duo-battery.gif" width="384" alt="电池模式、音量调节时吠叫与静音时佩戴口罩"></a></td>
+    <td align="center"><a href="doc/screenshots/rounder.gif"><img src="doc/screenshots/rounder.gif" width="384" alt="屏幕圆角与圆角设置变化"></a></td>
+  </tr>
+  <tr><th colspan="2">剪贴面板 · Paster</th></tr>
+  <tr>
+    <td align="center" colspan="2"><a href="doc/screenshots/paster.gif"><img src="doc/screenshots/paster.gif" width="900" alt="剪贴历史与置顶示例"></a></td>
+  </tr>
+  <tr><th colspan="2">截图工具 · Shotter</th></tr>
+  <tr>
+    <td align="center" colspan="2"><a href="doc/screenshots/shotter.gif"><img src="doc/screenshots/shotter.gif" width="900" alt="在设置窗口截图上添加矩形、箭头、序号和文字"></a></td>
+  </tr>
 </table>
 
-<details>
-<summary>展开其他设置截图</summary>
+### 状态小狗互动
 
-<table>
-  <tr><th>炫彩签名</th><th>系统监控</th></tr>
-  <tr><td><a href="doc/screenshots/settings-texter@2x.png"><img src="doc/screenshots/settings-texter@2x.png" width="420" alt="炫彩签名外观设置"></a></td><td><a href="doc/screenshots/settings-monitor@2x.png"><img src="doc/screenshots/settings-monitor@2x.png" width="420" alt="监控项目设置"></a></td></tr>
-  <tr><th>聚合控制</th><th>剪贴面板</th></tr>
-  <tr><td><a href="doc/screenshots/settings-duo@2x.png"><img src="doc/screenshots/settings-duo@2x.png" width="420" alt="聚合控制菜单栏设置"></a></td><td><a href="doc/screenshots/settings-paster@2x.png"><img src="doc/screenshots/settings-paster@2x.png" width="420" alt="剪贴面板设置"></a></td></tr>
-  <tr><th>截图工具</th><th>屏幕圆角</th></tr>
-  <tr><td><a href="doc/screenshots/settings-shotter@2x.png"><img src="doc/screenshots/settings-shotter@2x.png" width="420" alt="截图快捷键设置"></a></td><td><a href="doc/screenshots/settings-rounder@2x.png"><img src="doc/screenshots/settings-rounder@2x.png" width="420" alt="屏幕圆角设置"></a></td></tr>
-</table>
+<p align="center"><a href="doc/screenshots/interactions.gif"><img src="doc/screenshots/interactions.gif" width="900" alt="状态小狗的复制、截图和点击互动"></a></p>
 
-</details>
-
-界面会随 macOS 版本和系统外观变化。macOS 27 不提供菜单栏折叠模块，因此未展示 Hidder 截图。
+界面会随 macOS 版本和系统外观变化。macOS 27 及以上版本不提供菜单栏折叠模块。
 
 ## 功能概览
 
